@@ -1,0 +1,34 @@
+#todoist {
+  height: 90svh;
+  max-width: 400px;
+  width: 80%;
+  padding: 1rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+
+  border: 1px solid black;
+  background-image: linear-gradient(135deg, #43cea2, #185a9d);
+  border-radius: 12px;
+
+  margin: 0 auto;
+}
+
+#todoist-heading {
+  font-family: Roboto, sans-serif;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+@media (max-width: 600px) {
+  #todoist {
+    padding: 0.5rem;
+  }
+
+  #todoist-heading {
+    font-weight: 500;
+  }
+}

@@ -1,0 +1,38 @@
+#todo-input-container {
+  display: flex;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  margin-left: 16px;
+  margin-right: 16px; 
+  gap: 8px;
+}
+
+#todo-input {
+  flex-grow: 1;
+  min-width: 0;
+  padding: 6px;
+  border: none;
+  border-radius: 4px;
+}
+
+#add-todo-button,
+#clear-todos-button {
+  padding: 10px 14px;
+  font-family: Roboto;
+  background-color: #97cbdbb1;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+#add-todo-button:hover,
+#clear-todos-button:hover {
+  background-color: #549bb0b1;
+}
+
+#add-todo-button:active,
+#clear-todos-button:active {
+  background-color: #0c93bcb1;
+}
